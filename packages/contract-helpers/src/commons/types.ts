@@ -50,6 +50,7 @@ export const ChainIdToNetwork: Record<number, string> = {
   146: 'sonic',
   42220: 'celo',
   1868: 'soneium',
+  2892: 'alpen_testnet',
 };
 
 export enum ChainId {
@@ -86,6 +87,7 @@ export enum ChainId {
   sonic = 146,
   celo = 42220,
   soneium = 1868,
+  alpen_testnet = 2892,
 }
 export type ConstantAddressesByNetwork = Record<
   string,
